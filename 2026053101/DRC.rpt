@@ -1,0 +1,18 @@
+** Drc report for 2026053101.kicad_pcb **
+** Created on 2026-06-19T00:06:24+0900 **
+
+** Found 2 DRC violations **
+[silk_overlap]: シルクスクリーンのオーバーラップ
+    ルール: 基板の設定のシルクスクリーンの制約; warning
+    @(85.0900 mm, 92.7100 mm): 矩形 (F.Silkscreen 上)
+    @(99.6450 mm, 96.4900 mm): セグメント of U2 、F.Silkscreen 上
+[silk_overlap]: シルクスクリーンのオーバーラップ
+    ルール: 基板の設定のシルクスクリーンの制約; warning
+    @(99.6450 mm, 106.7100 mm): セグメント of U2 、F.Silkscreen 上
+    @(85.0900 mm, 92.7100 mm): 矩形 (F.Silkscreen 上)
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

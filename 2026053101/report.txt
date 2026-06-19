@@ -1,0 +1,27 @@
+情報: シンボル 'H9:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: 合計警告数: 0、エラー数: 0.
+情報: シンボル 'U2:Package_TO_SOT_THT:TO-220-3_Vertical' を処理中です。
+情報: シンボル 'U1:Package_DIP:DIP-18_W7.62mm' を処理中です。
+情報: シンボル 'J3:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical' を処理中です。
+情報: シンボル 'J2:Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical' を処理中です。
+情報: シンボル 'J1:Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical' を処理中です。
+情報: シンボル 'H12:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H11:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H10:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'A1:Module:Arduino_Nano' を処理中です。
+情報: シンボル 'H8:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H7:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H6:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H5:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H4:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H3:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H2:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'H1:MountingHole:MountingHole_2.7mm_M2.5_ISO7380' を処理中です。
+情報: シンボル 'F1:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm' を処理中です。
+情報: シンボル 'C2:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm' を処理中です。
+情報: シンボル 'C1:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm' を処理中です。
+
+
+
+
+情報: 合計警告数: 0、エラー数: 0.
