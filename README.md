@@ -2,6 +2,10 @@
 
 3.3V, 5V といった電圧で動作するArduino nanoに、DC12〜24Vのデバイスを接続する。
 
+<img width="585" height="417" alt="Image" src="https://github.com/user-attachments/assets/f4aaea0f-5305-42ef-b316-cb0bb27a2c15" />
+<img width="493" height="359" alt="Image" src="https://github.com/user-attachments/assets/355401ae-405b-46a4-8276-feefee301713" />
+
+
 想定している構成は、
 
 - Arduino nano
